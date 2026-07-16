@@ -12,6 +12,8 @@ echo "==> Cleaning dist/"
 rm -rf dist
 mkdir -p dist
 
+echo ${{ secrets.GITHUB_TOKEN }}
+
 echo "==> Copying sources to dist/"
 cp src/*.js dist/
 
