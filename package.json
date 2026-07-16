@@ -1,0 +1,27 @@
+{
+  "name": "slugkit",
+  "version": "0.3.1",
+  "description": "Tiny, dependency-free URL slug generator with transliteration.",
+  "keywords": ["slug", "slugify", "url", "seo", "string"],
+  "license": "MIT",
+  "author": "slugkit contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example-org/slugkit.git"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "src"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "lint": "eslint src",
+    "test": "node --test",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "eslint": "^9.9.0"
+  }
+}
